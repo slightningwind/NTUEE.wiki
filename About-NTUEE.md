@@ -1,1 +1,1 @@
-NTUEE (Which stands for **N**ew **T**echnique **U**tilized **E**nhanced **E**nigma) is an encrypting/decrypting application which is inspired by the encrypting mechanism of the real enigma machine.
+NTUEE (Which stands for **N**ew **T**echnique **U**tilized **E**nhanced **E**nigma) is an encrypting/decrypting application whose mechanism is inspired by that of the real enigma machine.
